@@ -1,0 +1,11 @@
+## Interface: 30403
+## Title: Block Trades Fix
+## Notes: Fix the in-game setting "Block Trades" resetting sporadically by storing an addon variable to keep updating the in-game CVar.
+## Version: 1.0.0
+## DefaultState: enabled
+## Author: CassiniEU @ Twitch.com
+## SavedVariablesPerCharacter: BlockTradesFix_Options
+
+BlockTradesFix.lua
+
+Modules\SlashCommands.lua
